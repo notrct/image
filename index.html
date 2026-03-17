@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Secure Panel</title>
+
+<style>
+body{
+  margin:0;
+  font-family:sans-serif;
+  background:#0f172a;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+#app{
+  width:350px;
+  background:#1e293b;
+  border-radius:20px;
+  padding:20px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+h2{
+  margin-bottom:15px;
+}
+
+.bar{
+  height:16px;
+  background:#334155;
+  border-radius:20px;
+  overflow:hidden;
+  margin-bottom:20px;
+}
+
+.progress{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,#22c55e,#4ade80);
+}
+
+video{
+  width:100%;
+  border-radius:12px;
+  margin-top:10px;
+}
+
+button{
+  margin-top:10px;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+  background:#22c55e;
+  color:#000;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+#info{
+  margin-top:10px;
+  font-size:0.85rem;
+  text-align:left;
+}
+</style>
+
+</head>
+<body>
+
+<div id="app">
+  <h2 id="status">Connecting...</h2>
+
+  <div class="bar">
+    <div class="progress" id="progress"></div>
+  </div>
+
+  <video id="video" autoplay playsinline></video>
+
+  <button id="startBtn">Start Camera</button>
+  <button id="switchBtn">Switch Camera</button>
+
+  <div id="info">
+    🌍 <span id="country">-</span><br>
+    ⏰ <span id="timezone">-</span><br>
+    💬 Images: <span id="count">0</span>
+  </div>
+</div>
+
+<script src="App.js"></script>
+</body>
+</html> 
